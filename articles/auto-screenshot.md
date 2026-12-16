@@ -3,7 +3,7 @@ title: "画面を変えるPRに、Storybookのスクショを自動で貼る仕�
 emoji: "📸"
 type: "tech"
 topics: ["storybook", "playwright", "githubactions", "codereview", "ai"]
-published: false
+published: true
 ---
 ## はじめに
 
