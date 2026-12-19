@@ -3,7 +3,7 @@ title: "skillで開発フロー大分効率化した話"
 emoji: "🛠️"
 type: "idea" # tech: 技術記事 / idea: アイデア
 topics: ["claudecode", "ai", "開発効率化", "コードレビュー", "チーム開発"]
-published: false
+published: true
 ---
 
 ## 何したか
