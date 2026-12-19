@@ -50,9 +50,23 @@ flowchart TD
 
 PR の本文は必要があるときだけ「画面イメージ」の項目を追加、それ以外は通常どおりテンプレートのままにしています。
 
-画像が多くなると見づらいので、基本は折りたたみで表示しています。
+画像が多くなると見づらいので、基本は折りたたみで表示しています。PR本文に追加される欄はこんなイメージです。
 
-![画面イメージ](/images/auto-screenshot/flow.png)
+````markdown:PR本文に追加される欄（イメージ）
+## 画面イメージ
+
+<details>
+<summary>ProductCard / Default</summary>
+
+（ここにスクショが入る）
+</details>
+
+<details>
+<summary>ProductCard / SoldOut</summary>
+
+（ここにスクショが入る）
+</details>
+````
 
 ## 工夫した点
 
