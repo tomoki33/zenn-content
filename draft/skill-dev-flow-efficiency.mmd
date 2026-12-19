@@ -1,0 +1,20 @@
+flowchart TD
+  A["AIが実装"] --> B["create-pr<br>テンプレでPR作成"]
+  B --> S["スクショ添付<br>画面修正があれば自動で"]
+  S --> E["cross-review<br>別モデルが外部レビュー"]
+  E --> F{"指摘に<br>対処する？"}
+  F -- する --> G["AIが自動修正"]
+  F -- しない --> C
+  G --> C{"自動approve<br>できる？"}
+  C -- できる --> D["ラベル付与<br>GitHub Actionsがapprove"]
+  D --> M["人間がマージ"]
+  C -- できない --> H["deploy-dev-verify<br>動作確認項目を洗い出し<br>AI担当／人間担当で提示"]
+  H --> I{"AIの確認を<br>許可する？"}
+  I --> J["deploy-dev<br>競合しない形でdevへ"]
+  J --> K["deploy-dev-verify<br>AI担当分を自動確認"]
+  J --> L["人間担当分を確認"]
+  K --> N["request-review<br>レビュアー自動アサイン"]
+  L --> N
+
+  classDef human fill:#fde68a,stroke:#b45309,color:#000
+  class F,I,L,M human
