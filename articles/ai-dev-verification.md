@@ -3,7 +3,7 @@ title: "動作確認を安全に自動化したかった話"
 emoji: "🖱️"
 type: "tech" # tech: 技術記事 / idea: アイデア
 topics: ["ai", "playwright", "mcp", "テスト", "セキュリティ"]
-published: false
+published: true
 ---
 
 ## きっかけ
