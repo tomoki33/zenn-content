@@ -3,7 +3,7 @@ title: "Orca使ってるけどちゃんと使えてるのか自分？と思っ�
 emoji: "🐋"
 type: "idea" # tech: 技術記事 / idea: アイデア
 topics: ["orca", "claudecode", "ai", "git", "開発環境"]
-published: false
+published: true
 ---
 
 ## きっかけ
